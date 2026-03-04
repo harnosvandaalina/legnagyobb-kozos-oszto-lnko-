@@ -1,0 +1,4 @@
+/*ket egesz szam legnagyobb kozos osztojat adja vissza
+bemenet ket egesz szam 
+kimenet egy szam 
+*/
